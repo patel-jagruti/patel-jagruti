@@ -123,19 +123,6 @@ All my public repositories in one place. Explore my code and projects.
 
 </div>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=patel-jagruti&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="Patel Jagrutiben GitHub stats" height="165" />
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=patel-jagruti&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=patel-jagruti&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=patel-jagruti&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution activity graph" width="95%" />
-
-</div>
-
 ## 🎯 What I'm Working On
 
 - Building more full stack projects with React and APIs
