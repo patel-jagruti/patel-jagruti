@@ -10,21 +10,19 @@
 <a href="mailto:jagrauti.p05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=patel-jagruti&amp;label=Profile%20Views&amp;color=0ea5e9&amp;style=for-the-badge" alt="Profile views" />
-
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 MCA student at Parul University, Vadodara, Gujarat
-- 💻 Full Stack Web Developer who loves building real-world projects
-- 🌱 Building full stack projects with React.js, Node.js, Express.js and PostgreSQL
-- 🛠️ I build with React, JavaScript, Node.js, Express, PHP, MySQL, SQL, C#, ASP.NET and Python
-- 📍 Based in Vadodara, India
-- 🤝 Open to internships and junior developer roles
-
+- 🎓 MCA student at Parul University, Vadodara (Semester 4) · BCA graduate (2025, GPA 7.72)
+- 💻 Detail-oriented Full Stack Web Developer building responsive, database-driven web applications
+- 🌱 Building end-to-end projects with React.js, Node.js, Express.js, ASP.NET, PHP, MySQL and PostgreSQL
+- 🗄️ Focused on clean backend architecture, relational database management and user-friendly code
+- 📜 6 certifications, including an IIT Bombay credential in Java
+- 📍 Based in Vadodara, Gujarat, India
+- 🤝 Open to entry-level software developer roles and internships
 ## 🚀 Tech Stack
 
 <div align="center">
