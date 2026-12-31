@@ -2,7 +2,7 @@
 
 # Hi, I'm Patel Jagrutiben Takhatsinh 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Full+Stack+Web+Developer;React.js+%7C+Node.js+%7C+Express.js;ASP.NET+%7C+PHP+%7C+MySQL+%7C+PostgreSQL;MCA+Student+at+Parul+University" alt="Typing SVG" /></a>
+<p align="center"><b>Full Stack Web Developer</b></p>
 
 <p>
 <a href="https://github.com/patel-jagruti"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
