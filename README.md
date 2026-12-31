@@ -129,8 +129,8 @@ All my public repositories in one place. Explore my code and projects.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=patel-jagruti&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="Patel Jagrutiben GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=patel-jagruti&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" height="165" />
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=patel-jagruti&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true" alt="Patel Jagrutiben GitHub stats" height="165" />
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=patel-jagruti&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=patel-jagruti&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
 
